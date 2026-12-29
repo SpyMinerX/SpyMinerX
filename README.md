@@ -1,162 +1,84 @@
-<!--
-  SpyMiner · GitHub Profile README
-  Profile: https://github.com/SpyMinerX
-  Pending: confirmed LinkedIn URL, MedMesh description, publication author/year metadata.
-  AegisMesh's planned European footprint is not presented as deployed.
--->
+<a href="https://spyminer.dev"><img src="header.png" width="100%" alt="The name SpyMiner. Pink circuit traces run from its eight letters once along the SpyMiner logo, a bow tie, and on to a green terminal strip with the entries Jugend forscht and EUCYS, AegisMesh, Lumpenladen, Zoo Management System, MEDMESH, Laser PCBs, More projects and Contact." /></a>
 
-<div align="center">
+# Hey, I'm SpyMiner 🏳️‍⚧️
 
-<h1>Hey, I'm SpyMiner 🏳️‍⚧️</h1>
+I build systems from the server down to the circuit board. I study electrical engineering and information technology at TUM, and flight and vehicle informatics at THI in Ingolstadt. Outside university I'm active in the ambulance service and the fire service, and I look after radio, IT and vehicle technology for civil protection.
 
-<strong>Backend-first Full-Stack Engineer · Infrastructure Builder · Systems Enthusiast</strong>
+**I'm open to freelance projects and engineering jobs**, mainly backend, infrastructure, and radio or embedded systems. Have a look at [my portfolio](https://spyminer.dev), write me [an email](mailto:contact@spyminer.dev) or find me [on Discord](https://discord.com/users/418323201811152897).
 
-<br /><br />
+## Jugend forscht and EUCYS
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;size=19&amp;duration=3200&amp;pause=1000&amp;color=67E8F9&amp;center=true&amp;vCenter=true&amp;width=750&amp;height=55&amp;lines=Backend+engineering+%26+distributed+infrastructure;Designing+resilient+systems+that+actually+run;Bridging+software%2C+hardware+and+communications;Building+for+the+real+world" />
-  <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;size=19&amp;duration=3200&amp;pause=1000&amp;color=0F766E&amp;center=true&amp;vCenter=true&amp;width=750&amp;height=55&amp;lines=Backend+engineering+%26+distributed+infrastructure;Designing+resilient+systems+that+actually+run;Bridging+software%2C+hardware+and+communications;Building+for+the+real+world" />
-  <img alt="Backend engineering, distributed infrastructure and real-world systems" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;size=19&amp;duration=3200&amp;pause=1000&amp;color=0F766E&amp;center=true&amp;vCenter=true&amp;width=750&amp;height=55&amp;lines=Backend+engineering+%26+distributed+infrastructure;Designing+resilient+systems+that+actually+run;Bridging+software%2C+hardware+and+communications;Building+for+the+real+world" />
-</picture>
+In 2025 my [Zoo Management System](https://spyminer.dev/#zoo-management-system) went from the regional round in Ingolstadt to the European contest in Riga.
+
+- **National winner at Jugend forscht**, Germany's youth science contest: first prize in the category Arbeitswelt (world of work), plus the Europa-Preis of the German Research Foundation (DFG)
+- **EUROfusion prize at EUCYS**, the EU Contest for Young Scientists, among 133 young researchers from 37 countries
+- **Internship at JET:** the prize took me to the fusion experiments JET and MAST Upgrade in Culham, England, for a week. [Watch the video by EUROfusion](https://www.youtube.com/watch?v=Wa4-f0X2fbI)
+- **On the way there:** first prize in technology in Ingolstadt, and state winner in Bavaria for the best interdisciplinary project
+
+The year before, a project on acoustic levitation won the Fraunhofer Talents prize in Bavaria and the Mensa prize in the regional round in Munich. [The simulation is public.](https://github.com/SpyMinerX/Akustische-Levitation)
+
+## Projects
+
+- **[Zoo Management System](https://spyminer.dev/#zoo-management-system)** measures and regulates the climate at Zoo Wasserstern in Ingolstadt, where keepers used to write everything down by hand. It uses Raspberry Pis, my own sensor boards and a two-wire bus I designed for the long cables. You can read [the report on ResearchGate](https://doi.org/10.13140/RG.2.2.26752.60161) (in German).
+- **[AegisMesh](https://aegismesh.xyz)** is my own hosting platform on Kubernetes, with PostgreSQL, sign-in, object storage and a CDN behind one web console. It is a working proof of concept; the network of servers across Europe is still a plan.
+- **[Lumpenladen](https://lumpenladen.net)** gives every club its own merch shop. Built for DoldenWerk, running on AegisMesh.
+- **[Junge Poesie](https://jungepoesie.de)** is the website of a club for young poets, also running on AegisMesh.
+- **[MEDMESH](https://medmesh.de)** brings encrypted radio pagers to medical teams at events, where the phone network is often overloaded. It is a DoldenWerk product in development. I design the pager's circuit board and write the firmware and the control room software.
+- **[Laser PCBs](https://github.com/SpyMinerX/laser-pc-fab)** is my attempt to make circuit boards with a fibre laser instead of etching chemicals.
+
+## More to try and read
+
+- **Fire service:** [BFSwatch](https://github.com/SpyMinerX/BFSwatch) sends an email when a course at the Bavarian fire service schools has free places. The [add-on for Home Assistant](https://github.com/SpyMinerX/Restplatzboerse-FWS-HomeAssistant) sends it to the phone.
+- **Electronics and light:** [NEOclock](https://github.com/SpyMinerX/NEOclock) is a word clock with 114 LEDs, and [Stage Laser Projection](https://github.com/SpyMinerX/StageLaserProjection) draws and plays laser effects for the stage.
+- **Science and teaching:** [Manim Video Course Creator](https://github.com/SpyMinerX/Manim-Video-Course-Creator) turns a script into animated lecture videos. The [photoelectric effect](https://github.com/SpyMinerX/PhotoElectricEffectSim) is a simulation for physics lessons.
+- **Apps:** [Abyss](https://github.com/SpyMinerX/dive-planner) plans decompression dives, [SM Cookbook](https://github.com/SpyMinerX/sm-cookbook) is a recipe library for the phone, and [ORBIT](https://orbit.doldenwerk.de) turns a small NFC chip into a link.
+- **Office and servers:** [PasswordVault](https://github.com/SpyMinerX/passwordvault) for teams, [PDF Share](https://github.com/SpyMinerX/pdfshare) for QR codes that never change, and [IMAP Backup](https://github.com/SpyMinerX/IMAP-Download-Backups) for whole mailboxes.
+- **School:** a small [3D engine](https://github.com/SpyMinerX/3DGameEngine) in Java
+
+Not all of my infrastructure and client work is public. [My portfolio lists many more projects](https://spyminer.dev/#more), sorted by topic.
+
+## What I work with
+
+JavaScript, TypeScript and Python, C and C++ for microcontrollers. PostgreSQL and MySQL. Docker, Kubernetes, Linux and Cloudflare. Raspberry Pi, LoRa radio and KiCad.
+
+<details>
+<summary><strong>Auf Deutsch lesen</strong></summary>
 
 <br />
 
-<img alt="Based in Ingolstadt" src="https://img.shields.io/badge/Ingolstadt-Germany-0f172a?style=flat-square" />
-<img alt="TUM and THI student" src="https://img.shields.io/badge/TUM_%26_THI-Student-0f766e?style=flat-square" />
-<img alt="Open to work and freelance" src="https://img.shields.io/badge/Open_to-Work_%26_Freelance-0891b2?style=flat-square" />
+Ich baue Systeme vom Server bis zur Platine. Ich studiere Elektrotechnik und Informationstechnik an der TUM sowie Flug- und Fahrzeuginformatik an der THI in Ingolstadt. Neben dem Studium bin ich im Rettungsdienst und bei der Feuerwehr aktiv und kümmere mich im Katastrophenschutz um Funk, IT und Fahrzeugtechnik.
 
-<br /><br />
+**Ich bin offen für Freelance-Projekte und Stellen**, vor allem rund um Backend, Infrastruktur, Funk und eingebettete Systeme. Mehr steht in [meinem Portfolio](https://spyminer.dev). Du erreichst mich [per E-Mail](mailto:contact@spyminer.dev) oder [auf Discord](https://discord.com/users/418323201811152897).
 
-<a href="https://spyminer.dev"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-0f172a?style=for-the-badge&amp;logo=firefoxbrowser&amp;logoColor=white" /></a>
-<a href="https://aegismesh.xyz"><img alt="AegisMesh" src="https://img.shields.io/badge/AegisMesh-0f172a?style=for-the-badge&amp;logo=docker&amp;logoColor=white" /></a>
-<a href="mailto:contact@spyminer.dev"><img alt="Email" src="https://img.shields.io/badge/Email-0f172a?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" /></a>
-<a href="https://discord.com/users/418323201811152897"><img alt="Discord" src="https://img.shields.io/badge/Discord-0f172a?style=for-the-badge&amp;logo=discord&amp;logoColor=white" /></a>
+### Jugend forscht und EUCYS
 
-<!-- Add a LinkedIn badge once the correct profile URL is available. -->
+2025 kam mein [Zoo Management System](https://spyminer.dev/#zoo-management-system) vom Regionalwettbewerb in Ingolstadt bis zum Europawettbewerb in Riga.
 
-</div>
+- **Bundessieg bei Jugend forscht:** 1. Preis im Fachgebiet Arbeitswelt, dazu der Europa-Preis der Deutschen Forschungsgemeinschaft (DFG)
+- **EUROfusion-Preis beim EUCYS**, dem EU Contest for Young Scientists, unter 133 jungen Forschenden aus 37 Ländern
+- **Praktikum am JET:** Der Preis führte mich für eine Woche zu den Fusionsexperimenten JET und MAST Upgrade in Culham, England. [Zum Video von EUROfusion](https://www.youtube.com/watch?v=Wa4-f0X2fbI) (Englisch)
+- **Auf dem Weg dorthin:** 1. Preis im Fachgebiet Technik in Ingolstadt und Landessieg in Bayern für das beste interdisziplinäre Projekt
 
----
+Im Jahr davor gab es für ein Projekt zur akustischen Levitation den Sonderpreis von Fraunhofer Talents in Bayern und den Mensa-Sonderpreis beim Regionalwettbewerb in München. [Die Simulation ist öffentlich.](https://github.com/SpyMinerX/Akustische-Levitation)
 
-## 01 / About me · Über mich
+### Projekte
 
-I'm a **backend-focused full-stack engineer** who enjoys working across the entire system: application code, APIs, networks, infrastructure and the hardware at the other end. I'm particularly interested in **distributed systems, self-hosting, high availability, container orchestration and communication technology**. Languages are tools; architecture, reliability and a useful result come first.
+- **[Zoo Management System](https://spyminer.dev/#zoo-management-system)** misst und regelt das Klima im Zoo Wasserstern in Ingolstadt, wo früher alles von Hand aufgeschrieben wurde. Dahinter stecken Raspberry Pis, eigene Sensorplatinen und ein Bus mit zwei Leitungen, den ich für die langen Kabel entworfen habe. [Der Bericht steht auf ResearchGate.](https://doi.org/10.13140/RG.2.2.26752.60161)
+- **[AegisMesh](https://aegismesh.xyz)** ist meine eigene Hosting-Plattform auf Kubernetes, mit PostgreSQL, Anmeldung, Objektspeicher und CDN hinter einer Weboberfläche. Sie läuft als Machbarkeitsnachweis, das Netz aus Servern in ganz Europa ist noch in Planung.
+- **[Lumpenladen](https://lumpenladen.net)** gibt jedem Verein seinen eigenen Fanshop. Gebaut für DoldenWerk, läuft auf AegisMesh.
+- **[Junge Poesie](https://jungepoesie.de)** ist die Webseite eines Vereins für junge Dichterinnen und Dichter und läuft ebenfalls auf AegisMesh.
+- **[MEDMESH](https://medmesh.de)** bringt verschlüsselte Funkmelder zu Sanitätsteams auf Veranstaltungen, wo das Handynetz oft überlastet ist. Es ist ein Produkt von DoldenWerk und noch in Entwicklung. Ich entwerfe die Platine des Melders und schreibe die Firmware und die Software für die Einsatzleitung.
+- **[Laser PCBs](https://github.com/SpyMinerX/laser-pc-fab)** ist mein Versuch, Platinen mit einem Faserlaser statt mit Ätzmitteln herzustellen.
 
-I study **Electrical Engineering & Information Technology at TUM** and **Flight & Vehicle Informatics at THI**. Outside university, I'm a **paramedic and firefighter**, and I work with radio, IT and vehicle technology for civil protection (*Katastrophenschutz*) in the context of the **BRK and fire services**.
+### Mehr zum Ausprobieren und Lesen
 
-<details>
-<summary>🇩🇪 Auf Deutsch lesen</summary>
+- **Feuerwehr:** [BFSwatch](https://github.com/SpyMinerX/BFSwatch) schickt eine E-Mail, wenn an den Staatlichen Feuerwehrschulen in Bayern Lehrgangsplätze frei werden. Das [Add-on für Home Assistant](https://github.com/SpyMinerX/Restplatzboerse-FWS-HomeAssistant) meldet es aufs Handy.
+- **Elektronik und Licht:** [NEOclock](https://github.com/SpyMinerX/NEOclock) ist eine Wortuhr mit 114 LEDs, und [Stage Laser Projection](https://github.com/SpyMinerX/StageLaserProjection) zeichnet und spielt Lasereffekte für die Bühne.
+- **Wissenschaft und Lehre:** Der [Manim Video Course Creator](https://github.com/SpyMinerX/Manim-Video-Course-Creator) macht aus einem Skript animierte Lehrvideos. Der [Fotoeffekt](https://github.com/SpyMinerX/PhotoElectricEffectSim) ist eine Simulation für den Physikunterricht.
+- **Apps:** [Abyss](https://github.com/SpyMinerX/dive-planner) plant Dekompressionstauchgänge, [SM Cookbook](https://github.com/SpyMinerX/sm-cookbook) ist eine Rezeptsammlung fürs Handy, und [ORBIT](https://orbit.doldenwerk.de) macht aus einem kleinen NFC-Chip einen Link.
+- **Büro und Server:** [PasswordVault](https://github.com/SpyMinerX/passwordvault) für Teams, [PDF Share](https://github.com/SpyMinerX/pdfshare) für QR-Codes, die sich nie ändern, und [IMAP Backup](https://github.com/SpyMinerX/IMAP-Download-Backups) für ganze Postfächer.
+- **Schule:** eine kleine [3D-Engine](https://github.com/SpyMinerX/3DGameEngine) in Java
 
-Ich bin **Full-Stack-Entwickler mit Schwerpunkt Backend** und arbeite gerne am Gesamtsystem – vom Anwendungscode über APIs und Netzwerke bis zur Infrastruktur und Hardware. Besonders interessieren mich **verteilte Systeme, Self-Hosting, Hochverfügbarkeit, Container-Orchestrierung und Kommunikationstechnik**. Die Programmiersprache ist für mich ein Werkzeug; entscheidend sind gute Architektur und zuverlässige Lösungen.
-
-Ich studiere **Elektrotechnik und Informationstechnik an der TUM** sowie **Flug- und Fahrzeuginformatik an der THI**. Daneben bin ich **im Rettungsdienst und bei der Feuerwehr aktiv** und beschäftige mich mit Funk-, IT- und Fahrzeugtechnik im **Katastrophenschutz** im Umfeld von **BRK und Feuerwehr**.
+Nicht alle meine Infrastruktur- und Kundenprojekte sind öffentlich. [In meinem Portfolio stehen viele weitere](https://spyminer.dev/#more), nach Themen sortiert.
 
 </details>
-
-## 02 / Featured projects · Ausgewählte Projekte
-
-<table>
-<tr>
-<td width="50%" valign="top">
-<h3>🛡️ <a href="https://aegismesh.xyz">AegisMesh</a></h3>
-<p><strong>Distributed hosting infrastructure</strong></p>
-<p>My Docker Swarm-based hosting and deployment infrastructure: stateless services, CDN and object storage, databases and distributed application hosting. It supports projects such as <a href="https://lumpenladen.net">Lumpenladen</a> and <a href="https://jungepoesie.de">Junge Poesie</a>.</p>
-<p>I'm developing AegisMesh into a unified platform for containers, managed PostgreSQL, domains and identity management. The wider European multi-node footprint is a <strong>planned architecture</strong>, not a claim of an already deployed 32-node fleet.</p>
-<p><em>Eigene Hosting-Plattform auf Docker-Swarm-Basis für zustandslose Dienste, CDN, Datenbanken und verteilte Anwendungen. Der europaweite Ausbau ist noch in Planung.</em></p>
-<p><code>Docker Swarm</code> <code>Oracle Cloud</code> <code>PostgreSQL</code> <code>Cloudflare</code></p>
-<p><a href="https://aegismesh.xyz">Website ↗</a> · <a href="https://github.com/SpyMinerX/aegismesh-console">Console repository ↗</a></p>
-</td>
-<td width="50%" valign="top">
-<h3>🐾 <a href="https://spyminer.dev/documents/Zoo-Management-System.pdf">Zoo Management System (ZMS)</a></h3>
-<p><strong>IoT · Automation · Industry 4.0</strong></p>
-<p>A modular automation and monitoring platform for zoo operations, using Raspberry Pi controllers, a <strong>custom hardware bus</strong> and a <strong>custom communication protocol</strong>. Designed for distributed, independently operating modules with environmental monitoring, climate and lighting automation, live dashboards and data logging.</p>
-<p><strong>Presented at Jugend forscht 2025.</strong></p>
-<p><em>Modulares Zoo-Managementsystem mit Raspberry-Pi-Steuerungen, eigenem Hardware-Bus und Kommunikationsprotokoll – für Monitoring, Klima- und Lichtautomatisierung sowie verteilte Steuerung.</em></p>
-<p><code>Node.js</code> <code>MySQL</code> <code>Raspberry Pi</code> <code>WebSockets</code></p>
-<p><a href="https://spyminer.dev/documents/Zoo-Management-System.pdf">Project documentation ↗</a> · <a href="https://github.com/SpyMinerX/ZWMS-v4">Repository ↗</a> · <a href="https://doi.org/10.13140/RG.2.2.26752.60161">Publication ↗</a></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<h3>🛍️ <a href="https://lumpenladen.net">Lumpenladen</a></h3>
-<p><strong>Multi-tenant commerce</strong></p>
-<p>A launched, multi-tenant storefront platform with tenant, product and order administration, supported by my own hosting infrastructure.</p>
-<p><em>Veröffentlichte mandantenfähige Shop-Plattform mit Mandanten-, Produkt- und Bestellverwaltung.</em></p>
-<p><a href="https://lumpenladen.net">Visit Lumpenladen ↗</a></p>
-</td>
-<td width="50%" valign="top">
-<h3>✍️ <a href="https://jungepoesie.de">Junge Poesie</a></h3>
-<p><strong>Community &amp; publishing</strong></p>
-<p>A literary web platform for poetry, publications and events, hosted on my infrastructure.</p>
-<p><em>Webplattform für Gedichte, Veröffentlichungen und Veranstaltungen – betrieben auf meiner Infrastruktur.</em></p>
-<p><a href="https://jungepoesie.de">Visit Junge Poesie ↗</a></p>
-</td>
-</tr>
-</table>
-
-**Other work / Weitere Projekte:** [DoldenWerk](https://doldenwerk.de) · [MedMesh](https://medmesh.de) · [More on my portfolio](https://spyminer.dev)
-
-> Not all of my infrastructure and client work is public. GitHub repository statistics only tell part of the story.  
-> *Nicht jedes Infrastruktur- oder Kundenprojekt ist öffentlich. Meine GitHub-Statistiken zeigen daher nur einen Ausschnitt.*
-
-## 03 / Tech & engineering · Technologien
-
-<div align="center">
-<img src="https://skillicons.dev/icons?i=js,py,c,nodejs,docker,linux,git,postgres,mysql,cloudflare,raspberrypi&amp;theme=dark" alt="JavaScript, Python, C, Node.js, Docker, Linux, Git, PostgreSQL, MySQL, Cloudflare and Raspberry Pi" />
-
-<br /><br />
-
-<img alt="Oracle Cloud" src="https://img.shields.io/badge/Oracle_Cloud-Infrastructure-F80000?style=flat-square&amp;logo=oracle&amp;logoColor=white" />
-<img alt="Docker Swarm" src="https://img.shields.io/badge/Docker-Swarm-2496ED?style=flat-square&amp;logo=docker&amp;logoColor=white" />
-<img alt="Distributed architecture" src="https://img.shields.io/badge/Architecture-Distributed_Systems-0f766e?style=flat-square" />
-<img alt="Infrastructure" src="https://img.shields.io/badge/Focus-Self_Hosting_%26_HA-0891b2?style=flat-square" />
-</div>
-
-**My focus / Meine Schwerpunkte:** Backend systems · APIs · Container orchestration · Self-hosted platforms · Networking · Database architecture · IoT and embedded integration · Radio and communications technology
-
-**Languages / Sprachen:** JavaScript · Python · C — whichever best fits the application.
-
-## 04 / Education & experience · Studium & Erfahrung
-
-- 🎓 **Technical University of Munich (TUM)** — Electrical Engineering & Information Technology / *Elektrotechnik und Informationstechnik*
-- 🎓 **Technische Hochschule Ingolstadt (THI)** — Flight & Vehicle Informatics / *Flug- und Fahrzeuginformatik*
-- ⚛️ **UK Atomic Energy Authority (UKAEA)** — internship at the **Joint European Torus (JET)**
-- 🐾 **Jugend forscht 2025** — presentation of my **Zoo Management System**
-- 🚒 **Emergency services** — paramedic & firefighter / *Rettungsdienst & Feuerwehr*
-- 📻 **Civil protection** — communications, radio and vehicle IT / *Funk-, Kommunikations- und Fahrzeugtechnik im Katastrophenschutz*
-
-## 05 / Research & publications · Forschung & Publikationen
-
-📄 **[Zoo Management System: Eine modulare Plattform für digitale Verwaltung, Sensorik und Automatisierung im Zoobetrieb](https://doi.org/10.13140/RG.2.2.26752.60161)**
-
-A technical publication about my modular platform for digital zoo management, environmental sensing and automation.
-
-*Technische Veröffentlichung über mein modulares System für digitale Zooverwaltung, Sensorik und Automatisierung.*
-
-[**Read on ResearchGate ↗**](https://www.researchgate.net/publication/416978077_Zoo_Management_System_Eine_modulare_Plattform_fur_digitale_Verwaltung_Sensorik_und_Automatisierung_im_Zoobetrieb) · [**DOI ↗**](https://doi.org/10.13140/RG.2.2.26752.60161) · `10.13140/RG.2.2.26752.60161`
-
-<!-- Add verified authors, publication date, and venue if applicable. ResearchGate posting alone does not establish peer review. -->
-
-## 06 / Languages on GitHub · Sprachen auf GitHub
-
-<div align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=SpyMinerX&amp;layout=compact&amp;langs_count=7&amp;hide_border=true&amp;theme=github_dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=SpyMinerX&amp;layout=compact&amp;langs_count=7&amp;hide_border=true&amp;theme=default" />
-  <img alt="Languages used in public GitHub repositories" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SpyMinerX&amp;layout=compact&amp;langs_count=7&amp;hide_border=true" />
-</picture>
-
-<sub>Public repositories only — not a ranking of my proficiency. / Nur öffentliche Repositories – keine Bewertung meiner Kenntnisse.</sub>
-</div>
-
-## 07 / Let's connect · Kontakt
-
-I'm open to **selected freelance projects, engineering opportunities and collaborations**—especially in **backend systems, infrastructure, communications and practical engineering**.
-
-*Ich bin offen für **ausgewählte Freelance-Projekte, berufliche Möglichkeiten und Kooperationen** – insbesondere rund um **Backend, Infrastruktur, Kommunikation und praxisnahe Systemtechnik**.*
-
-**[Portfolio](https://spyminer.dev) · [AegisMesh](https://aegismesh.xyz) · [Email](mailto:contact@spyminer.dev) · [Discord](https://discord.com/users/418323201811152897)**
-
-<!-- Add your confirmed LinkedIn profile URL here. -->
-
-<div align="center"><sub>Build thoughtfully. Operate reliably. · Durchdacht entwickeln. Zuverlässig betreiben.</sub></div>
